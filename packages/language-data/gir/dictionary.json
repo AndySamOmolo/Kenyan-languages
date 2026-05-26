@@ -1,0 +1,222 @@
+[
+  {
+    "english": "hello",
+    "translation": "Vidze?",
+    "romanized": "VI-dze",
+    "partOfSpeech": "exclamation",
+    "example_en": "Hello, how are you?",
+    "example_tr": "Vidze, unaendereradze?",
+    "category": "greetings",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "good morning",
+    "translation": "Udzalamkadze?",
+    "romanized": "u-dza-lam-KA-dze",
+    "partOfSpeech": "phrase",
+    "example_en": "Good morning, how did you sleep?",
+    "example_tr": "Udzalamkadze?",
+    "category": "greetings",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "how are you",
+    "translation": "Unaendereradze?",
+    "romanized": "u-na-en-de-re-RA-dze",
+    "partOfSpeech": "phrase",
+    "example_en": "How are you doing?",
+    "example_tr": "Unaendereradze?",
+    "category": "greetings",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "i am fine",
+    "translation": "Ni tototo",
+    "romanized": "ni to-TO-to",
+    "partOfSpeech": "phrase",
+    "example_en": "I am fine, thank you.",
+    "example_tr": "Ni tototo, asanta.",
+    "category": "greetings",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "thank you",
+    "translation": "Asanta",
+    "romanized": "a-SAN-ta",
+    "partOfSpeech": "exclamation",
+    "example_en": "Thank you very much.",
+    "example_tr": "Asanta sana.",
+    "category": "greetings",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "one",
+    "translation": "Mosi",
+    "romanized": "MO-si",
+    "partOfSpeech": "noun",
+    "example_en": "I have one.",
+    "example_tr": "Nina mosi.",
+    "category": "numbers",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "two",
+    "translation": "Hiri",
+    "romanized": "HI-ri",
+    "partOfSpeech": "noun",
+    "example_en": "There are two goats.",
+    "example_tr": "Kuna mbuzi hiri.",
+    "category": "numbers",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "three",
+    "translation": "Hahu",
+    "romanized": "HA-hu",
+    "partOfSpeech": "noun",
+    "example_en": "I see three people.",
+    "example_tr": "Naona atu hahu.",
+    "category": "numbers",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "five",
+    "translation": "Tsano",
+    "romanized": "TSA-no",
+    "partOfSpeech": "noun",
+    "example_en": "Give me five.",
+    "example_tr": "Nipe tsano.",
+    "category": "numbers",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "ten",
+    "translation": "Kumi",
+    "romanized": "KU-mi",
+    "partOfSpeech": "noun",
+    "example_en": "I counted ten chickens.",
+    "example_tr": "Nahesabu nguku kumi.",
+    "category": "numbers",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "father",
+    "translation": "Baba",
+    "romanized": "BA-ba",
+    "partOfSpeech": "noun",
+    "example_en": "My father is a farmer.",
+    "example_tr": "Baba wangu ni mulimi.",
+    "category": "family",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "mother",
+    "translation": "M'ama",
+    "romanized": "MA-ma",
+    "partOfSpeech": "noun",
+    "example_en": "My mother cooks well.",
+    "example_tr": "M'ama wangu anapika vizuri.",
+    "category": "family",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "child",
+    "translation": "Mwana",
+    "romanized": "MWA-na",
+    "partOfSpeech": "noun",
+    "example_en": "The child is playing.",
+    "example_tr": "Mwana anacheza.",
+    "category": "family",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "husband",
+    "translation": "Mulume",
+    "romanized": "mu-LU-me",
+    "partOfSpeech": "noun",
+    "example_en": "My husband is working.",
+    "example_tr": "Mulume wangu anafanya kazi.",
+    "category": "family",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "wife",
+    "translation": "Muche",
+    "romanized": "MU-che",
+    "partOfSpeech": "noun",
+    "example_en": "My wife is at home.",
+    "example_tr": "Muche wangu yumo nyumbani.",
+    "category": "family",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "cow",
+    "translation": "Ng'ombe",
+    "romanized": "NGOM-be",
+    "partOfSpeech": "noun",
+    "example_en": "The cow gives us milk.",
+    "example_tr": "Ng'ombe anatupha maziva.",
+    "category": "animals",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "goat",
+    "translation": "Mbuzi",
+    "romanized": "MBU-zi",
+    "partOfSpeech": "noun",
+    "example_en": "We have many goats.",
+    "example_tr": "Huna mbuzi anji.",
+    "category": "animals",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "cat",
+    "translation": "Paka",
+    "romanized": "PA-ka",
+    "partOfSpeech": "noun",
+    "example_en": "The cat is sleeping.",
+    "example_tr": "Paka analala.",
+    "category": "animals",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "hyena",
+    "translation": "Fisi",
+    "romanized": "FI-si",
+    "partOfSpeech": "noun",
+    "example_en": "The hyena comes at night.",
+    "example_tr": "Fisi anakuja usiku.",
+    "category": "animals",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  },
+  {
+    "english": "i love you",
+    "translation": "Nakuhenza",
+    "romanized": "na-ku-HEN-za",
+    "partOfSpeech": "phrase",
+    "example_en": "I love you very much.",
+    "example_tr": "Nakuhenza sana.",
+    "category": "greetings",
+    "contributors": ["Lugha Team"],
+    "isVerified": true
+  }
+]
